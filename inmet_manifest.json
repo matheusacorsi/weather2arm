@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-04T17:52:06.873636Z",
+  "generated_at_utc": "2026-12-05T17:56:38.920488Z",
   "data_dir": "/home/runner/work/weather2arm/weather2arm/INMET",
   "timezone_offset_hours": -3,
-  "station_count": 630,
+  "station_count": 651,
   "stations": [
     {
       "station_code": "A001",
@@ -403,8 +403,8 @@
     {
       "station_code": "A042",
       "station_name": "BRAZLANDIA",
-      "latitude": -15.6525,
-      "longitude": -48.20138888,
+      "latitude": -15.59972221,
+      "longitude": -48.1311111,
       "uf": "DF",
       "region": "CO",
       "coverage_start_local": "2024-12-31T21:00:00-03:00",
@@ -469,8 +469,8 @@
     {
       "station_code": "A048",
       "station_name": "SANTA FE DO ARAGUAIA",
-      "latitude": -7.12416666,
-      "longitude": -48.78138888,
+      "latitude": -7.124191,
+      "longitude": -48.781267,
       "uf": "TO",
       "region": "N",
       "coverage_start_local": "2024-12-31T21:00:00-03:00",
@@ -491,8 +491,8 @@
     {
       "station_code": "A050",
       "station_name": "RIO SONO",
-      "latitude": -9.79333333,
-      "longitude": -47.13277777,
+      "latitude": -9.793363,
+      "longitude": -47.132732,
       "uf": "TO",
       "region": "N",
       "coverage_start_local": "2024-12-31T21:00:00-03:00",
@@ -590,8 +590,8 @@
     {
       "station_code": "A104",
       "station_name": "RIO BRANCO",
-      "latitude": -9.95916666,
-      "longitude": -67.86888888,
+      "latitude": -9.95920402,
+      "longitude": -67.86898266,
       "uf": "AC",
       "region": "N",
       "coverage_start_local": "2024-12-31T21:00:00-03:00",
@@ -819,6 +819,17 @@
       "total_records": 16776
     },
     {
+      "station_code": "A137",
+      "station_name": "MARECHAL THAUMATURGO",
+      "latitude": -8.95,
+      "longitude": -72.78666666,
+      "uf": "AC",
+      "region": "N",
+      "coverage_start_local": "2024-12-31T21:00:00-03:00",
+      "coverage_end_local": "2025-12-31T20:00:00-03:00",
+      "total_records": 8760
+    },
+    {
       "station_code": "A138",
       "station_name": "FEIJO",
       "latitude": -8.14277777,
@@ -843,7 +854,7 @@
     {
       "station_code": "A144",
       "station_name": "NOVO ARIPUANA",
-      "latitude": -5.1411111,
+      "latitude": -8.0911111,
       "longitude": -60.38055554,
       "uf": "AM",
       "region": "N",
@@ -1017,6 +1028,28 @@
       "total_records": 16776
     },
     {
+      "station_code": "A217",
+      "station_name": "FAROL de SANTANA",
+      "latitude": -2.27083332,
+      "longitude": -43.62416666,
+      "uf": "MA",
+      "region": "NE",
+      "coverage_start_local": "2024-12-31T21:00:00-03:00",
+      "coverage_end_local": "2025-12-31T20:00:00-03:00",
+      "total_records": 8760
+    },
+    {
+      "station_code": "A218",
+      "station_name": "PREGUICAS",
+      "latitude": -2.59222221,
+      "longitude": -42.7075,
+      "uf": "MA",
+      "region": "NE",
+      "coverage_start_local": "2024-12-31T21:00:00-03:00",
+      "coverage_end_local": "2025-12-31T20:00:00-03:00",
+      "total_records": 8760
+    },
+    {
       "station_code": "A219",
       "station_name": "TURIACU",
       "latitude": -1.66111111,
@@ -1059,6 +1092,17 @@
       "coverage_start_local": "2024-12-31T21:00:00-03:00",
       "coverage_end_local": "2026-11-30T20:00:00-03:00",
       "total_records": 16776
+    },
+    {
+      "station_code": "A223",
+      "station_name": "ALTO PARNAIBA",
+      "latitude": -9.10833333,
+      "longitude": -45.93194443,
+      "uf": "MA",
+      "region": "NE",
+      "coverage_start_local": "2024-12-31T21:00:00-03:00",
+      "coverage_end_local": "2025-12-31T20:00:00-03:00",
+      "total_records": 8760
     },
     {
       "station_code": "A224",
@@ -1235,6 +1279,17 @@
       "coverage_start_local": "2024-12-31T21:00:00-03:00",
       "coverage_end_local": "2026-11-30T20:00:00-03:00",
       "total_records": 16776
+    },
+    {
+      "station_code": "A240",
+      "station_name": "MARABA",
+      "latitude": -5.36638888,
+      "longitude": -49.05111111,
+      "uf": "PA",
+      "region": "N",
+      "coverage_start_local": "2024-12-31T21:00:00-03:00",
+      "coverage_end_local": "2025-12-31T20:00:00-03:00",
+      "total_records": 8760
     },
     {
       "station_code": "A241",
@@ -1435,6 +1490,17 @@
       "total_records": 16776
     },
     {
+      "station_code": "A305",
+      "station_name": "FORTALEZA",
+      "latitude": -3.81583333,
+      "longitude": -38.53777777,
+      "uf": "CE",
+      "region": "NE",
+      "coverage_start_local": "2024-12-31T21:00:00-03:00",
+      "coverage_end_local": "2025-12-31T20:00:00-03:00",
+      "total_records": 8760
+    },
+    {
       "station_code": "A306",
       "station_name": "SOBRAL",
       "latitude": -3.74805555,
@@ -1444,6 +1510,17 @@
       "coverage_start_local": "2024-12-31T21:00:00-03:00",
       "coverage_end_local": "2026-11-30T20:00:00-03:00",
       "total_records": 16776
+    },
+    {
+      "station_code": "A307",
+      "station_name": "PETROLINA",
+      "latitude": -9.38833333,
+      "longitude": -40.52333332,
+      "uf": "PE",
+      "region": "NE",
+      "coverage_start_local": "2024-12-31T21:00:00-03:00",
+      "coverage_end_local": "2025-12-31T20:00:00-03:00",
+      "total_records": 8760
     },
     {
       "station_code": "A308",
@@ -1580,8 +1657,8 @@
     {
       "station_code": "A320",
       "station_name": "JOAO PESSOA",
-      "latitude": -7.1436111,
-      "longitude": -34.84972221,
+      "latitude": -7.16527777,
+      "longitude": -34.81555555,
       "uf": "PB",
       "region": "NE",
       "coverage_start_local": "2024-12-31T21:00:00-03:00",
@@ -1734,8 +1811,8 @@
     {
       "station_code": "A334",
       "station_name": "MONTEIRO",
-      "latitude": -7.88277777,
-      "longitude": -37.12749999,
+      "latitude": -7.89444444,
+      "longitude": -37.12472221,
       "uf": "PB",
       "region": "NE",
       "coverage_start_local": "2024-12-31T21:00:00-03:00",
@@ -1774,6 +1851,17 @@
       "coverage_start_local": "2024-12-31T21:00:00-03:00",
       "coverage_end_local": "2026-11-30T20:00:00-03:00",
       "total_records": 16776
+    },
+    {
+      "station_code": "A339",
+      "station_name": "JAGUARUANA",
+      "latitude": -4.83777777,
+      "longitude": -37.69972221,
+      "uf": "CE",
+      "region": "NE",
+      "coverage_start_local": "2024-12-31T21:00:00-03:00",
+      "coverage_end_local": "2025-12-31T20:00:00-03:00",
+      "total_records": 8760
     },
     {
       "station_code": "A340",
@@ -1818,6 +1906,17 @@
       "coverage_start_local": "2024-12-31T21:00:00-03:00",
       "coverage_end_local": "2026-11-30T20:00:00-03:00",
       "total_records": 16776
+    },
+    {
+      "station_code": "A344",
+      "station_name": "CALCANHAR",
+      "latitude": -5.16,
+      "longitude": -35.48749999,
+      "uf": "RN",
+      "region": "NE",
+      "coverage_start_local": "2024-12-31T21:00:00-03:00",
+      "coverage_end_local": "2025-12-31T20:00:00-03:00",
+      "total_records": 8760
     },
     {
       "station_code": "A345",
@@ -2240,13 +2339,24 @@
     {
       "station_code": "A404",
       "station_name": "LUIS EDUARDO MAGALHAES",
-      "latitude": -12.08499999,
-      "longitude": -45.70527777,
+      "latitude": -12.1525,
+      "longitude": -45.82972221,
       "uf": "BA",
       "region": "NE",
       "coverage_start_local": "2024-12-31T21:00:00-03:00",
       "coverage_end_local": "2026-11-30T20:00:00-03:00",
       "total_records": 16776
+    },
+    {
+      "station_code": "A405",
+      "station_name": "CARAVELAS",
+      "latitude": -17.73944444,
+      "longitude": -39.25861111,
+      "uf": "BA",
+      "region": "NE",
+      "coverage_start_local": "2024-12-31T21:00:00-03:00",
+      "coverage_end_local": "2025-12-31T20:00:00-03:00",
+      "total_records": 8760
     },
     {
       "station_code": "A406",
@@ -2370,6 +2480,17 @@
       "total_records": 16776
     },
     {
+      "station_code": "A418",
+      "station_name": "BOM JESUS DA LAPA",
+      "latitude": -13.25111111,
+      "longitude": -43.40527777,
+      "uf": "BA",
+      "region": "NE",
+      "coverage_start_local": "2024-12-31T21:00:00-03:00",
+      "coverage_end_local": "2025-12-31T20:00:00-03:00",
+      "total_records": 8760
+    },
+    {
       "station_code": "A419",
       "station_name": "POCO VERDE",
       "latitude": -10.73805555,
@@ -2390,6 +2511,17 @@
       "coverage_start_local": "2024-12-31T21:00:00-03:00",
       "coverage_end_local": "2026-11-30T20:00:00-03:00",
       "total_records": 16776
+    },
+    {
+      "station_code": "A422",
+      "station_name": "ABROLHOS",
+      "latitude": -17.96305555,
+      "longitude": -38.70333333,
+      "uf": "BA",
+      "region": "NE",
+      "coverage_start_local": "2024-12-31T21:00:00-03:00",
+      "coverage_end_local": "2025-12-31T20:00:00-03:00",
+      "total_records": 8760
     },
     {
       "station_code": "A423",
@@ -2667,6 +2799,28 @@
       "total_records": 16776
     },
     {
+      "station_code": "A450",
+      "station_name": "JEREMOABO",
+      "latitude": -10.08083332,
+      "longitude": -38.34583333,
+      "uf": "BA",
+      "region": "NE",
+      "coverage_start_local": "2024-12-31T21:00:00-03:00",
+      "coverage_end_local": "2025-12-31T20:00:00-03:00",
+      "total_records": 8760
+    },
+    {
+      "station_code": "A451",
+      "station_name": "ITABAIANA",
+      "latitude": -10.67166666,
+      "longitude": -37.47138888,
+      "uf": "SE",
+      "region": "NE",
+      "coverage_start_local": "2024-12-31T21:00:00-03:00",
+      "coverage_end_local": "2025-12-31T20:00:00-03:00",
+      "total_records": 8760
+    },
+    {
       "station_code": "A452",
       "station_name": "FORMOSA DO RIO PRETO",
       "latitude": -11.05222222,
@@ -2701,7 +2855,7 @@
     },
     {
       "station_code": "A456",
-      "station_name": "SALVADOR-RADIO FAROL",
+      "station_name": "SALVADOR (RADIO FAROL)",
       "latitude": -12.80833333,
       "longitude": -38.49583333,
       "uf": "BA",
@@ -3215,6 +3369,17 @@
       "coverage_start_local": "2024-12-31T21:00:00-03:00",
       "coverage_end_local": "2026-11-30T20:00:00-03:00",
       "total_records": 16776
+    },
+    {
+      "station_code": "A548",
+      "station_name": "CHAPADA GAUCHA",
+      "latitude": -15.30027777,
+      "longitude": -45.61749999,
+      "uf": "MG",
+      "region": "SE",
+      "coverage_start_local": "2024-12-31T21:00:00-03:00",
+      "coverage_end_local": "2025-12-31T20:00:00-03:00",
+      "total_records": 8760
     },
     {
       "station_code": "A549",
@@ -3823,7 +3988,7 @@
     },
     {
       "station_code": "A637",
-      "station_name": "PATY DO ALFERES - AVELAR",
+      "station_name": "Paty do Alferes - Avelar",
       "latitude": -22.34722221,
       "longitude": -43.41777777,
       "uf": "RJ",
@@ -3853,6 +4018,17 @@
       "coverage_start_local": "2024-12-31T21:00:00-03:00",
       "coverage_end_local": "2026-11-30T20:00:00-03:00",
       "total_records": 16776
+    },
+    {
+      "station_code": "A659",
+      "station_name": "SILVA JARDIM",
+      "latitude": -22.64583333,
+      "longitude": -42.41555555,
+      "uf": "RJ",
+      "region": "SE",
+      "coverage_start_local": "2024-12-31T21:00:00-03:00",
+      "coverage_end_local": "2025-12-31T20:00:00-03:00",
+      "total_records": 8760
     },
     {
       "station_code": "A667",
@@ -4704,8 +4880,8 @@
     {
       "station_code": "A810",
       "station_name": "SANTA ROSA",
-      "latitude": -27.84805555,
-      "longitude": -54.45222222,
+      "latitude": -27.89055555,
+      "longitude": -54.47999999,
       "uf": "RS",
       "region": "S",
       "coverage_start_local": "2024-12-31T21:00:00-03:00",
@@ -5307,10 +5483,21 @@
       "total_records": 16776
     },
     {
+      "station_code": "A866",
+      "station_name": "Laguna  - Farol de Santa Marta",
+      "latitude": -28.60444444,
+      "longitude": -48.81333333,
+      "uf": "SC",
+      "region": "S",
+      "coverage_start_local": "2024-12-31T21:00:00-03:00",
+      "coverage_end_local": "2025-12-31T20:00:00-03:00",
+      "total_records": 8760
+    },
+    {
       "station_code": "A867",
       "station_name": "ARARANGUA",
-      "latitude": -28.93138888,
-      "longitude": -49.49805555,
+      "latitude": -28.931353,
+      "longitude": -49.49792,
       "uf": "SC",
       "region": "S",
       "coverage_start_local": "2024-12-31T21:00:00-03:00",
@@ -5418,7 +5605,7 @@
     },
     {
       "station_code": "A878",
-      "station_name": "TAVARES - FAROL DE MOSTARDAS",
+      "station_name": "MOSTARDAS",
       "latitude": -31.24833333,
       "longitude": -50.90638888,
       "uf": "RS",
@@ -5551,8 +5738,8 @@
     {
       "station_code": "A895",
       "station_name": "CHAPECO",
-      "latitude": -27.08527777,
-      "longitude": -52.63583333,
+      "latitude": -27.0853111,
+      "longitude": -52.6357111,
       "uf": "SC",
       "region": "S",
       "coverage_start_local": "2024-12-31T21:00:00-03:00",
@@ -5583,7 +5770,7 @@
     },
     {
       "station_code": "A899",
-      "station_name": "SANTA VITORIA DO PALMAR - BARRA DO CHUI",
+      "station_name": "Santa Vitoria do Palmar - Barra do Chui",
       "latitude": -33.74222221,
       "longitude": -53.37222221,
       "uf": "RS",
@@ -5725,6 +5912,17 @@
       "total_records": 16776
     },
     {
+      "station_code": "A913",
+      "station_name": "COMODORO",
+      "latitude": -13.70805555,
+      "longitude": -59.7625,
+      "uf": "MT",
+      "region": "CO",
+      "coverage_start_local": "2024-12-31T21:00:00-03:00",
+      "coverage_end_local": "2025-12-31T20:00:00-03:00",
+      "total_records": 8760
+    },
+    {
       "station_code": "A914",
       "station_name": "JUARA",
       "latitude": -11.28027777,
@@ -5734,6 +5932,17 @@
       "coverage_start_local": "2024-12-31T21:00:00-03:00",
       "coverage_end_local": "2026-11-30T20:00:00-03:00",
       "total_records": 16776
+    },
+    {
+      "station_code": "A915",
+      "station_name": "PARANATINGA",
+      "latitude": -14.42138888,
+      "longitude": -54.0361111,
+      "uf": "MT",
+      "region": "CO",
+      "coverage_start_local": "2024-12-31T21:00:00-03:00",
+      "coverage_end_local": "2025-12-31T20:00:00-03:00",
+      "total_records": 8760
     },
     {
       "station_code": "A916",
@@ -5778,6 +5987,17 @@
       "coverage_start_local": "2024-12-31T21:00:00-03:00",
       "coverage_end_local": "2026-11-30T20:00:00-03:00",
       "total_records": 16776
+    },
+    {
+      "station_code": "A922",
+      "station_name": "VILA BELA DA SANTISSIMA TRINDADE",
+      "latitude": -15.06277777,
+      "longitude": -59.87305554,
+      "uf": "MT",
+      "region": "CO",
+      "coverage_start_local": "2024-12-31T21:00:00-03:00",
+      "coverage_end_local": "2025-12-31T20:00:00-03:00",
+      "total_records": 8760
     },
     {
       "station_code": "A923",
@@ -5848,8 +6068,8 @@
     {
       "station_code": "A929",
       "station_name": "NOVA UBIRATA",
-      "latitude": -13.68666666,
-      "longitude": -54.95611111,
+      "latitude": -13.41111111,
+      "longitude": -54.75222222,
       "uf": "MT",
       "region": "CO",
       "coverage_start_local": "2024-12-31T21:00:00-03:00",
@@ -5936,13 +6156,24 @@
     {
       "station_code": "A937",
       "station_name": "PONTES E LACERDA",
-      "latitude": -15.32527777,
-      "longitude": -59.2336111,
+      "latitude": -15.23444444,
+      "longitude": -59.3461111,
       "uf": "MT",
       "region": "CO",
       "coverage_start_local": "2024-12-31T21:00:00-03:00",
       "coverage_end_local": "2026-11-30T20:00:00-03:00",
       "total_records": 16776
+    },
+    {
+      "station_code": "A938",
+      "station_name": "VILHENA",
+      "latitude": -12.73499999,
+      "longitude": -60.15777777,
+      "uf": "RO",
+      "region": "N",
+      "coverage_start_local": "2024-12-31T21:00:00-03:00",
+      "coverage_end_local": "2025-12-31T20:00:00-03:00",
+      "total_records": 8760
     },
     {
       "station_code": "A939",
@@ -6310,8 +6541,8 @@
     {
       "station_code": "B806",
       "station_name": "COLOMBO",
-      "latitude": -25.32249999,
-      "longitude": -49.15777777,
+      "latitude": -25.322464,
+      "longitude": -49.157733,
       "uf": "PR",
       "region": "S",
       "coverage_start_local": "2024-12-31T21:00:00-03:00",
@@ -6683,7 +6914,7 @@
     },
     {
       "station_code": "B841",
-      "station_name": "TORRES-AEROPORTO",
+      "station_name": "TORRES",
       "latitude": -29.41361111,
       "longitude": -49.80361111,
       "uf": "RS",
