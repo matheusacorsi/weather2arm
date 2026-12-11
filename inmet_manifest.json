@@ -1,8 +1,8 @@
 {
-  "generated_at_utc": "2026-12-09T23:59:15.147497Z",
+  "generated_at_utc": "2026-12-11T02:31:21.246675Z",
   "data_dir": "/home/runner/work/weather2arm/weather2arm/INMET",
   "timezone_offset_hours": -3,
-  "station_count": 594,
+  "station_count": 651,
   "stations": [
     {
       "station_code": "A001",
@@ -1457,6 +1457,17 @@
       "total_records": 16776
     },
     {
+      "station_code": "A301",
+      "station_name": "RECIFE",
+      "latitude": -8.01888888,
+      "longitude": -34.94416666,
+      "uf": "PE",
+      "region": "NE",
+      "coverage_start_local": "2025-12-31T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 8016
+    },
+    {
       "station_code": "A303",
       "station_name": "MACEIO",
       "latitude": -9.55111111,
@@ -2260,6 +2271,50 @@
       "total_records": 16776
     },
     {
+      "station_code": "A387",
+      "station_name": "SANTA CRUZ DO CAPIBARIBE",
+      "latitude": -7.95083333,
+      "longitude": -36.22583332,
+      "uf": "PE",
+      "region": "NE",
+      "coverage_start_local": "2026-08-04T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 2832
+    },
+    {
+      "station_code": "A388",
+      "station_name": "ALIANCA",
+      "latitude": -7.60916666,
+      "longitude": -35.23527777,
+      "uf": "PE",
+      "region": "NE",
+      "coverage_start_local": "2026-08-01T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 2904
+    },
+    {
+      "station_code": "A389",
+      "station_name": "ITAPISSUMA",
+      "latitude": -7.77749999,
+      "longitude": -34.90027777,
+      "uf": "PE",
+      "region": "NE",
+      "coverage_start_local": "2026-07-29T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 2976
+    },
+    {
+      "station_code": "A390",
+      "station_name": "SAO JOSE DA COROA GRANDE",
+      "latitude": -8.8861111,
+      "longitude": -35.15305555,
+      "uf": "PE",
+      "region": "NE",
+      "coverage_start_local": "2026-08-09T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 2712
+    },
+    {
       "station_code": "A401",
       "station_name": "SALVADOR",
       "latitude": -13.00555555,
@@ -2819,6 +2874,17 @@
       "coverage_start_local": "2024-12-31T21:00:00-03:00",
       "coverage_end_local": "2026-11-30T20:00:00-03:00",
       "total_records": 16776
+    },
+    {
+      "station_code": "A472",
+      "station_name": "ACAJUTIBA",
+      "latitude": -11.65444444,
+      "longitude": -38.01583333,
+      "uf": "BA",
+      "region": "NE",
+      "coverage_start_local": "2026-05-08T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 4944
     },
     {
       "station_code": "A502",
@@ -4713,6 +4779,17 @@
       "total_records": 16776
     },
     {
+      "station_code": "A772",
+      "station_name": "AMAMBAI - NOVO HORIZONTE",
+      "latitude": -23.1211111,
+      "longitude": -54.86555555,
+      "uf": "MS",
+      "region": "CO",
+      "coverage_start_local": "2026-02-17T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 6864
+    },
+    {
       "station_code": "A801",
       "station_name": "PORTO ALEGRE - JARDIM BOTANICO",
       "latitude": -30.05361111,
@@ -6165,6 +6242,17 @@
       "total_records": 8880
     },
     {
+      "station_code": "A946",
+      "station_name": "MARCELANDIA",
+      "latitude": -11.08499999,
+      "longitude": -54.51388888,
+      "uf": "MT",
+      "region": "CO",
+      "coverage_start_local": "2025-12-31T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 8016
+    },
+    {
       "station_code": "A947",
       "station_name": "NOVO SANTO ANTONIO",
       "latitude": -12.28805555,
@@ -6174,6 +6262,17 @@
       "coverage_start_local": "2025-11-27T21:00:00-03:00",
       "coverage_end_local": "2026-11-30T20:00:00-03:00",
       "total_records": 8832
+    },
+    {
+      "station_code": "A948",
+      "station_name": "SANTA RITA DO TRIVELATO",
+      "latitude": -13.81805554,
+      "longitude": -55.26777777,
+      "uf": "MT",
+      "region": "CO",
+      "coverage_start_local": "2025-12-31T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 8016
     },
     {
       "station_code": "A949",
@@ -6198,6 +6297,39 @@
       "total_records": 8760
     },
     {
+      "station_code": "A951",
+      "station_name": "FELIZ NATAL",
+      "latitude": -12.39694444,
+      "longitude": -54.92999999,
+      "uf": "MT",
+      "region": "CO",
+      "coverage_start_local": "2025-12-31T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 8016
+    },
+    {
+      "station_code": "A952",
+      "station_name": "TABAPORA",
+      "latitude": -11.05055555,
+      "longitude": -56.83583333,
+      "uf": "MT",
+      "region": "CO",
+      "coverage_start_local": "2025-12-31T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 8016
+    },
+    {
+      "station_code": "A953",
+      "station_name": "NOVA CANAA DO NORTE",
+      "latitude": -10.62444443,
+      "longitude": -55.72416666,
+      "uf": "MT",
+      "region": "CO",
+      "coverage_start_local": "2025-12-31T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 8016
+    },
+    {
       "station_code": "A954",
       "station_name": "COCALINHO",
       "latitude": -14.38555555,
@@ -6218,6 +6350,171 @@
       "coverage_start_local": "2025-12-02T21:00:00-03:00",
       "coverage_end_local": "2026-11-30T20:00:00-03:00",
       "total_records": 8712
+    },
+    {
+      "station_code": "A956",
+      "station_name": "NOVA XAVANTINA",
+      "latitude": -14.69777777,
+      "longitude": -52.35027777,
+      "uf": "MT",
+      "region": "CO",
+      "coverage_start_local": "2025-12-31T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 8016
+    },
+    {
+      "station_code": "A957",
+      "station_name": "CANARANA",
+      "latitude": -13.47055554,
+      "longitude": -52.30444444,
+      "uf": "MT",
+      "region": "CO",
+      "coverage_start_local": "2026-02-08T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 7080
+    },
+    {
+      "station_code": "A958",
+      "station_name": "CHAPADA DOS GUIMARAES",
+      "latitude": -15.46055555,
+      "longitude": -55.74972221,
+      "uf": "MT",
+      "region": "CO",
+      "coverage_start_local": "2026-02-05T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 7152
+    },
+    {
+      "station_code": "A959",
+      "station_name": "NOVA UBIRATA - SEDE",
+      "latitude": -13.03249999,
+      "longitude": -55.24194444,
+      "uf": "MT",
+      "region": "CO",
+      "coverage_start_local": "2026-03-04T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 6504
+    },
+    {
+      "station_code": "A960",
+      "station_name": "PORTO ESPERIDIAO",
+      "latitude": -15.86083333,
+      "longitude": -58.47222221,
+      "uf": "MT",
+      "region": "CO",
+      "coverage_start_local": "2026-02-06T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 7128
+    },
+    {
+      "station_code": "A961",
+      "station_name": "MIRASSOL D'OESTE",
+      "latitude": -15.64027777,
+      "longitude": -58.07888888,
+      "uf": "MT",
+      "region": "CO",
+      "coverage_start_local": "2026-02-04T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 7176
+    },
+    {
+      "station_code": "A962",
+      "station_name": "CAMPOS DE JULIO",
+      "latitude": -13.72722221,
+      "longitude": -59.2625,
+      "uf": "MT",
+      "region": "CO",
+      "coverage_start_local": "2026-02-14T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 6936
+    },
+    {
+      "station_code": "A963",
+      "station_name": "COMODORO NORTE",
+      "latitude": -13.63555555,
+      "longitude": -59.78499999,
+      "uf": "MT",
+      "region": "CO",
+      "coverage_start_local": "2026-02-16T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 6888
+    },
+    {
+      "station_code": "A964",
+      "station_name": "ARIPUANA",
+      "latitude": -10.18249999,
+      "longitude": -59.45972222,
+      "uf": "MT",
+      "region": "CO",
+      "coverage_start_local": "2026-02-22T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 6744
+    },
+    {
+      "station_code": "A965",
+      "station_name": "COLNIZA",
+      "latitude": -9.45222222,
+      "longitude": -59.23527777,
+      "uf": "MT",
+      "region": "CO",
+      "coverage_start_local": "2026-02-21T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 6768
+    },
+    {
+      "station_code": "A966",
+      "station_name": "POCONE",
+      "latitude": -17.33666666,
+      "longitude": -56.76999999,
+      "uf": "MT",
+      "region": "CO",
+      "coverage_start_local": "2026-04-23T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 5304
+    },
+    {
+      "station_code": "A967",
+      "station_name": "BARRA DO BUGRES",
+      "latitude": -15.07583332,
+      "longitude": -57.19472221,
+      "uf": "MT",
+      "region": "CO",
+      "coverage_start_local": "2026-02-02T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 7224
+    },
+    {
+      "station_code": "A968",
+      "station_name": "CONFRESA",
+      "latitude": -10.65416666,
+      "longitude": -51.55222222,
+      "uf": "MT",
+      "region": "CO",
+      "coverage_start_local": "2026-03-10T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 6360
+    },
+    {
+      "station_code": "A969",
+      "station_name": "SANTO ANTONIO DO LEVERGER",
+      "latitude": -15.85472222,
+      "longitude": -56.07083332,
+      "uf": "MT",
+      "region": "CO",
+      "coverage_start_local": "2026-03-18T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 6168
+    },
+    {
+      "station_code": "A970",
+      "station_name": "ESPIGAO DO LESTE",
+      "latitude": -11.42666666,
+      "longitude": -52.18583333,
+      "uf": "MT",
+      "region": "CO",
+      "coverage_start_local": "2026-03-12T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 6312
     },
     {
       "station_code": "B803",
@@ -6330,6 +6627,17 @@
       "total_records": 11688
     },
     {
+      "station_code": "B815",
+      "station_name": "TAQUARI",
+      "latitude": -29.79166666,
+      "longitude": -51.82749999,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2025-12-31T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 8016
+    },
+    {
       "station_code": "B816",
       "station_name": "SANTA MARIA DO HERVAL",
       "latitude": -29.47916666,
@@ -6418,6 +6726,17 @@
       "total_records": 10560
     },
     {
+      "station_code": "B824",
+      "station_name": "VIAMAO",
+      "latitude": -30.11527777,
+      "longitude": -50.92916666,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2026-03-16T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 6216
+    },
+    {
       "station_code": "B825",
       "station_name": "PORTO ALEGRE - BELEM NOVO",
       "latitude": -30.1861111,
@@ -6484,6 +6803,17 @@
       "total_records": 10536
     },
     {
+      "station_code": "B831",
+      "station_name": "SAO LOURENCO DO SUL",
+      "latitude": -31.34055555,
+      "longitude": -52.01083333,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2025-12-31T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 8016
+    },
+    {
       "station_code": "B832",
       "station_name": "CAPAO DA CANOA",
       "latitude": -29.68527777,
@@ -6493,6 +6823,39 @@
       "coverage_start_local": "2025-10-12T21:00:00-03:00",
       "coverage_end_local": "2026-11-30T20:00:00-03:00",
       "total_records": 9936
+    },
+    {
+      "station_code": "B833",
+      "station_name": "CRUZ ALTA ( CENTRO)",
+      "latitude": -28.62583332,
+      "longitude": -53.61361111,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2025-12-31T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 8016
+    },
+    {
+      "station_code": "B834",
+      "station_name": "GARRUCHOS",
+      "latitude": -28.19694444,
+      "longitude": -55.62972221,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2025-12-31T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 8016
+    },
+    {
+      "station_code": "B835",
+      "station_name": "JOIA",
+      "latitude": -28.65027777,
+      "longitude": -54.11277777,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2025-12-31T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 8016
     },
     {
       "station_code": "B836",
@@ -6506,6 +6869,28 @@
       "total_records": 9936
     },
     {
+      "station_code": "B837",
+      "station_name": "PORTO XAVIER",
+      "latitude": -27.90277777,
+      "longitude": -55.16722221,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2025-12-31T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 8016
+    },
+    {
+      "station_code": "B838",
+      "station_name": "SALTO DO JACUI",
+      "latitude": -29.09638888,
+      "longitude": -53.2125,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2025-12-31T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 8016
+    },
+    {
       "station_code": "B839",
       "station_name": "SANTO ANTONIO DA PATRULHA",
       "latitude": -29.81611111,
@@ -6517,6 +6902,17 @@
       "total_records": 9936
     },
     {
+      "station_code": "B840",
+      "station_name": "SOBRADINHO",
+      "latitude": -29.39833333,
+      "longitude": -53.01361111,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2025-12-31T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 8016
+    },
+    {
       "station_code": "B841",
       "station_name": "TORRES",
       "latitude": -29.41361111,
@@ -6526,6 +6922,237 @@
       "coverage_start_local": "2025-10-12T21:00:00-03:00",
       "coverage_end_local": "2026-11-30T20:00:00-03:00",
       "total_records": 9936
+    },
+    {
+      "station_code": "B842",
+      "station_name": "CARAZINHO",
+      "latitude": -28.32333332,
+      "longitude": -52.81444444,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2025-12-31T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 8016
+    },
+    {
+      "station_code": "B843",
+      "station_name": "AJURICABA",
+      "latitude": -28.22083332,
+      "longitude": -53.6736111,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2025-12-31T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 8016
+    },
+    {
+      "station_code": "B844",
+      "station_name": "SANTO ANGELO",
+      "latitude": -28.27805554,
+      "longitude": -54.27388888,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2026-02-24T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 6696
+    },
+    {
+      "station_code": "B845",
+      "station_name": "ESPERANCA DO SUL",
+      "latitude": -27.37416666,
+      "longitude": -53.96916666,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2025-12-31T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 8016
+    },
+    {
+      "station_code": "B846",
+      "station_name": "NONOAI",
+      "latitude": -27.35861111,
+      "longitude": -52.77805554,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2025-12-31T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 8016
+    },
+    {
+      "station_code": "B847",
+      "station_name": "ALEGRETE (MARONNA)",
+      "latitude": -29.82138888,
+      "longitude": -55.88722221,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2026-02-03T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 7200
+    },
+    {
+      "station_code": "B848",
+      "station_name": "BARRA DO QUARAI",
+      "latitude": -30.11166666,
+      "longitude": -57.3361111,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2026-01-26T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 7392
+    },
+    {
+      "station_code": "B849",
+      "station_name": "ITACURUBI",
+      "latitude": -28.69916666,
+      "longitude": -55.38055554,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2026-01-20T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 7536
+    },
+    {
+      "station_code": "B850",
+      "station_name": "ITAQUI",
+      "latitude": -29.15555555,
+      "longitude": -56.55555555,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2026-01-27T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 7368
+    },
+    {
+      "station_code": "B851",
+      "station_name": "MACAMBARA",
+      "latitude": -29.15527777,
+      "longitude": -56.1786111,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2026-04-28T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 5184
+    },
+    {
+      "station_code": "B852",
+      "station_name": "DILERMANDO DE AGUIAR",
+      "latitude": -29.72555554,
+      "longitude": -54.18805555,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2026-02-03T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 7200
+    },
+    {
+      "station_code": "B853",
+      "station_name": "LAVRAS DO SUL",
+      "latitude": -30.7886111,
+      "longitude": -53.89416666,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2026-04-29T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 5160
+    },
+    {
+      "station_code": "B854",
+      "station_name": "FAXINAL DO SOTURNO",
+      "latitude": -29.58749999,
+      "longitude": -53.42749999,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2026-03-10T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 6360
+    },
+    {
+      "station_code": "B855",
+      "station_name": "Rosario do Sul",
+      "latitude": -30.25972222,
+      "longitude": -54.90222222,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2026-03-30T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 5880
+    },
+    {
+      "station_code": "B856",
+      "station_name": "BOM JESUS (INMET)",
+      "latitude": -28.66944443,
+      "longitude": -50.44194444,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2026-03-02T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 6552
+    },
+    {
+      "station_code": "B857",
+      "station_name": "BOM JESUS - SANTO INACIO",
+      "latitude": -28.51388888,
+      "longitude": -50.16777777,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2026-03-02T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 6552
+    },
+    {
+      "station_code": "B858",
+      "station_name": "CASCA",
+      "latitude": -28.56361111,
+      "longitude": -51.96916666,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2026-02-23T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 6720
+    },
+    {
+      "station_code": "B859",
+      "station_name": "MUCUM",
+      "latitude": -29.15361111,
+      "longitude": -51.86527777,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2026-02-23T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 6720
+    },
+    {
+      "station_code": "B860",
+      "station_name": "RELVADO",
+      "latitude": -29.10444444,
+      "longitude": -52.05277777,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2026-02-23T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 6720
+    },
+    {
+      "station_code": "B861",
+      "station_name": "SAO JOSE DO OURO",
+      "latitude": -27.77249999,
+      "longitude": -51.58666666,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2026-02-25T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 6672
+    },
+    {
+      "station_code": "B862",
+      "station_name": "MOSTARDAS - BACUPARI",
+      "latitude": -30.50611111,
+      "longitude": -50.41999999,
+      "uf": "RS",
+      "region": "S",
+      "coverage_start_local": "2026-03-08T21:00:00-03:00",
+      "coverage_end_local": "2026-11-30T20:00:00-03:00",
+      "total_records": 6408
     },
     {
       "station_code": "F501",
